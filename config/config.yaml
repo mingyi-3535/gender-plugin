@@ -1,0 +1,28 @@
+# 修正后的 config.yaml 格式
+features:
+  genderGuess: true
+
+permissions:
+  commands:
+    addGender: ['admins']
+    resetGender: ['reset']
+
+masterQQ:
+  - "261873272"
+  - "167155662"
+  - "E0E0120DA065BFDE4ABAF12AEADA4876"
+  - "F04EFD06A9BA19C670EF6BCF1930E685"
+
+reset:
+  - "E0E0120DA065BFDE4ABAF12AEADA4876"
+  - "F04EFD06A9BA19C670EF6BCF1930E685"
+
+whiteQQ: []
+
+whiteGroup: []
+
+blackQQ:
+  - "111111111"
+
+blackGroup:
+  - "222222222"

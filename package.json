@@ -1,0 +1,37 @@
+{
+  "name": "gender-plugin",
+  "version": "1.0.0",
+  "description": "基于Yunzai的猜(or 随机)性别的插件",
+  "keywords": [
+    "Yunzai",
+    "Yunzai-Bot",
+    "云崽",
+    "TRSS"
+  ],
+  "homepage": "https://github.com/mingyi-3535/gender-plugin#readme",
+  "bugs": {
+    "url": "https://github.com/mingyi-3535/gender-plugin/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mingyi-3535/gender-plugin.git"
+  },
+  "license": "MIT",
+  "author": "261873272@qq.com",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \\\"Error: no test specified\\\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "highlight.js": "^11.11.1",
+    "ioredis": "^5.6.1",
+    "js-yaml": "^4.1.0",
+    "marked": "^15.0.8",
+    "node-schedule": "^2.1.1",
+    "puppeteer": "*",
+    "qrcode": "^1.5.4"
+  }
+}
+  
